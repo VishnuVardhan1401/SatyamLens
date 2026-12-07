@@ -1,11 +1,14 @@
+
 # Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
 venv/
+.mypy_cache/
+.ruff_cache/
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
@@ -17,29 +20,54 @@ venv/
 .ipynb_checkpoints/
 
 # Datasets
-data/raw/*
-!data/raw/.gitkeep
-data/processed/*
-!data/processed/.gitkeep
+/data/raw/**
+/data/processed/**
+/data/external/**
+/data/samples/**
+
+# Preserve dataset directories and documentation
+!/data/**/
+!/data/**/.gitkeep
+!/data/README.md
 
 # Trained models
-models/*
-!models/.gitkeep
+/models/*
+!/models/.gitkeep
 
 # Generated artifacts
-artifacts/*
-!artifacts/.gitkeep
+/artifacts/*
+!/artifacts/.gitkeep
 
 # Local databases
 *.db
 *.sqlite
 *.sqlite3
+chroma_db/
 
 # Logs
 *.log
 
-# Model checkpoints
+# Model checkpoints and weights
 *.pt
 *.pth
 *.ckpt
 *.safetensors
+*.onnx
+*.gguf
+*.pkl
+*.joblib
+*.h5
+*.keras
+
+# Download archives
+*.zip
+*.tar.gz
+*.tgz
+
+# Local model caches
+.cache/
+huggingface_cache/
+
+# Temporary files
+*.tmp
+*.temp
