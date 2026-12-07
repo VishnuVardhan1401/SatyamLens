@@ -258,3 +258,69 @@ and experimental evaluation.
 
 No performance results are claimed before training
 and evaluation are completed.
+
+
+
+## 16. Zero-Cost Implementation Policy
+
+SATYAMLENS will be developed without mandatory paid
+APIs, subscriptions, or cloud infrastructure.
+
+### Free Embedding Models
+
+- sentence-transformers/all-MiniLM-L6-v2
+- BAAI/bge-small-en-v1.5
+- intfloat/e5-small-v2 (optional comparison)
+
+All embedding models will run locally using
+Sentence Transformers.
+
+### Free Language Models
+
+- Qwen2.5-1.5B-Instruct
+- Qwen2.5-3B-Instruct
+- Llama 3.2 3B (optional alternative)
+
+Local inference will use Ollama, subject to hardware
+compatibility and applicable model licenses.
+
+A deterministic report generator will serve as
+the offline baseline and fallback.
+
+### Free Evidence Retrieval APIs
+
+- Google Fact Check Tools API
+- Wikipedia MediaWiki API
+- Wikidata API
+- GDELT API
+- Crossref API
+- OpenAlex API (optional)
+
+External APIs will only be used within their
+available free quotas and usage policies.
+
+### Free Infrastructure
+
+- ChromaDB (local)
+- PostgreSQL (local)
+- FastAPI
+- Streamlit
+- LangChain
+- LangGraph
+- Google Colab free tier
+- GitHub
+- Docker Engine or eligible free Docker Desktop use
+
+### Cost and Reliability Constraints
+
+- No mandatory paid API keys.
+- No mandatory paid cloud services.
+- No automatic paid usage or billing.
+- No dependence on temporary promotional credits.
+- Cache evidence where permitted.
+- Handle API failures and rate limits gracefully.
+- Provide offline functionality where possible.
+- Verify licenses and API terms before integration.
+
+Target software and API expenditure: INR 0.
+
