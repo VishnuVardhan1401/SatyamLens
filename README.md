@@ -14,3 +14,113 @@ Planned Features
 - Evidence-based claim verification
 - Explainable investigation reports
 - Confidence calibration and uncertainty estimation
+
+
+
+## Phase 2 — Data Preprocessing and Validation
+
+The SATYAMLENS preprocessing layer supports
+reproducible text and video dataset preparation
+for misinformation and deepfake investigation.
+
+### Phase 2 Engineering Results
+
+| Metric | Result |
+|---|---:|
+| Original text records preserved | 178,283 |
+| Training-ready text records | 153,126 |
+| Excluded training records | 2,592 |
+| EDA visualizations | 8 |
+| Text Parquet files | 10 |
+| Validated sample videos | 4 |
+| Successfully decoded video frames | 1,514 |
+| Extracted sample images | 64 |
+| Exact cross-split claim overlap | 0 |
+| Case-insensitive cross-split overlap | 0 |
+| Automated tests passed | 72/72 |
+
+### Implemented Capabilities
+
+- LIAR and FEVER dataset ingestion.
+- Meaning-preserving text preprocessing.
+- Dataset-specific label encoding.
+- Duplicate and conflicting label detection.
+- Exploratory data analysis.
+- Training dataset filtering.
+- Parquet dataset export.
+- Video metadata and frame extraction.
+- SHA-256 integrity verification.
+- Exact dataset leakage validation.
+- Automated regression testing.
+
+### Preprocessing Technology Stack
+
+Python, Pandas, NumPy, Matplotlib, PyArrow,
+OpenCV, PyYAML, Pytest, Git, and GitHub.
+
+### Quick Verification
+
+Run automated tests:
+
+    python -m pytest -v
+
+Run text preprocessing:
+
+    python -m scripts.run_text_pipeline
+
+Generate the sample video manifest:
+
+    python -m src.preprocessing.video_manifest
+
+Run sample video preprocessing:
+
+    python -m scripts.run_video_pipeline
+
+Verify processed dataset splits:
+
+    python -m scripts.verify_dataset_splits
+
+Dataset-dependent commands require separately
+obtained local dataset files.
+
+### Documentation
+
+- [Problem Statement](docs/problem_statement.md)
+- [System Architecture](docs/architecture.md)
+- [Dataset Card](docs/dataset_card.md)
+- [EDA Findings](docs/eda_findings.md)
+- [Preprocessing Guide](docs/preprocessing.md)
+- [Phase 2 Technical Report](docs/phase2_report.md)
+
+### Responsible AI and Current Limitations
+
+SATYAMLENS is under active development.
+
+The current implementation provides validated
+data preprocessing infrastructure rather than
+a deployed misinformation detection model.
+
+Semantic near-duplicate detection, FEVER test
+provenance verification, and larger deepfake
+dataset preparation remain pending.
+
+The 64 extracted images are pipeline-testing
+samples and are not training eligible.
+
+The project prioritizes free-to-use tools,
+open-weight models, and local processing.
+
+### Development Roadmap
+
+- [x] Phase 0 — Project Setup
+- [x] Phase 1 — Research and Dataset Acquisition
+- [ ] Phase 2 — Data Preprocessing and EDA
+- [ ] Phase 3 — NLP Model Development
+- [ ] Phase 4 — Evidence Retrieval and Verification
+- [ ] Phase 5 — Deepfake Detection
+- [ ] Phase 6 — Multimodal Integration
+- [ ] Phase 7 — API, Frontend and Deployment
+
+Phase 2 release preparation is in progress.
+
+Planned release: v0.2.0.
