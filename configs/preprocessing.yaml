@@ -1,0 +1,35 @@
+project:
+  name: SATYAMLENS
+  version: "0.2.0"
+  random_seed: 42
+
+datasets:
+  liar:
+    raw_dir: data/raw/liar
+    output_dir: data/processed/text/liar
+
+  fever:
+    raw_dir: data/raw/fever
+    output_dir: data/processed/text/fever
+
+  faceforensics:
+    raw_dir: data/raw/faceforensics
+    output_dir: data/processed/video
+    sample_only: true
+
+preprocessing:
+  normalize_unicode: true
+  normalize_whitespace: true
+  preserve_negation: true
+  remove_exact_duplicates_within_split: true
+
+video:
+  max_frames_per_video: 16
+  image_size: 224
+  image_format: jpg
+  jpeg_quality: 95
+
+output:
+  format: parquet
+  reports_dir: artifacts/reports
+  eda_dir: artifacts/eda
