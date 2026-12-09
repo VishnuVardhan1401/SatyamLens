@@ -1,5 +1,3 @@
-Paste this initial version. We will update it throughout development.
-
 <WritingBlock id="58202" variant="document"># SATYAMLENS
 Beyond Detection. Towards the Truth.
 An evidence- and provenance-aware multimodal misinformation and deepfake investigation system.
