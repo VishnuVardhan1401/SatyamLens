@@ -114,13 +114,19 @@ open-weight models, and local processing.
 
 - [x] Phase 0 — Project Setup
 - [x] Phase 1 — Research and Dataset Acquisition
-- [ ] Phase 2 — Data Preprocessing and EDA
+- [x] Phase 2 — Data Preprocessing and EDA
 - [ ] Phase 3 — NLP Model Development
 - [ ] Phase 4 — Evidence Retrieval and Verification
 - [ ] Phase 5 — Deepfake Detection
 - [ ] Phase 6 — Multimodal Integration
 - [ ] Phase 7 — API, Frontend and Deployment
 
-Phase 2 release preparation is in progress.
+### Version
 
-Planned release: v0.2.0.
+Current version: v0.2.0
+
+Phase 2 preprocessing, exploratory data analysis,
+dataset validation, automated testing, and technical
+documentation are complete.
+
+Next milestone: Phase 3 — NLP Model Development.
