@@ -71,3 +71,6 @@ huggingface_cache/
 # Temporary files
 *.tmp
 *.temp
+
+models/nlp/
+artifacts/nlp/
