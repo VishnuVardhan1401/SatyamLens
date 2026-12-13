@@ -1,0 +1,8 @@
+# Install inside existing Python 3.11 environment; record resolved versions after testing.
+qdrant-client>=1.12,<2
+sentence-transformers>=3.3,<6
+transformers>=4.46,<5
+torch>=2.2,<3
+sentencepiece>=0.2,<1
+scikit-learn>=1.4,<2
+pytest>=8,<10
