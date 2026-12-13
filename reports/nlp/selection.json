@@ -1,0 +1,15 @@
+{
+  "kind": "transformer",
+  "model": "FacebookAI/roberta-base",
+  "macro_f1": 0.2852820009980731,
+  "label_map": {
+    "1": "false",
+    "3": "half-true",
+    "4": "mostly-true",
+    "5": "true",
+    "2": "barely-true",
+    "0": "pants-fire"
+  },
+  "transformer_deferred": false,
+  "beats_dummy": true
+}
