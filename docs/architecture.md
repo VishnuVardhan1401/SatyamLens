@@ -78,3 +78,29 @@ flowchart LR
 
 The implemented preprocessing layer provides
 the data foundation for future model development.
+
+
+## Phase 3 — NLP Classification Architecture
+
+```mermaid
+flowchart TD
+    A[LIAR Processed Dataset] --> B[Data Validation]
+    B --> C[Classical ML Pipeline]
+    B --> D[RoBERTa Fine-Tuning]
+    C --> E[Validation Model Comparison]
+    D --> E
+    E --> F[Frozen RoBERTa Model]
+    F --> G[Held-Out Test Evaluation]
+    F --> H[ClaimPredictor]
+    H --> I[Unverified Prediction]
+    I --> J[Future Evidence Verification]
+```
+
+### Components
+
+- data.py: Dataset loading, normalization and validation
+- metrics.py: Multiclass performance evaluation
+- train_baselines.py: Classical model training and tuning
+- train_transformer.py: RoBERTa fine-tuning
+- evaluate.py: Model selection and held-out evaluation
+- predict.py: Reusable claim inference

@@ -130,3 +130,76 @@ dataset validation, automated testing, and technical
 documentation are complete.
 
 Next milestone: Phase 3 — NLP Model Development.
+
+
+## Phase 3 — NLP Misinformation Detection
+
+Implemented a leakage-aware, six-class NLP classification pipeline using classical machine learning and transformer-based models.
+
+### Features
+
+- Validated LIAR dataset ingestion
+- TF-IDF feature extraction
+- Logistic Regression, Naive Bayes and Linear SVM
+- Hyperparameter tuning with GridSearchCV
+- Class imbalance handling
+- RoBERTa-base fine-tuning
+- Validation-based model selection
+- Independent held-out test evaluation
+- Confusion matrix and error analysis
+- Reusable inference interface
+- Automated software testing
+
+### Benchmark Results
+
+| Model | Validation Macro F1 |
+|---|---:|
+| Linear SVM | 25.24% |
+| RoBERTa-base | 28.53% |
+
+**Selected model:** RoBERTa-base
+
+- Relative validation Macro F1 improvement: 13.03%
+- Held-out test accuracy: 30.24%
+- Held-out test Macro F1: 29.54%
+- Automated tests: 100 passing
+
+### Execution
+
+Validate processed data:
+
+`python -m src.nlp.data`
+
+Train classical models:
+
+`python -m src.nlp.train_baselines`
+
+Fine-tune RoBERTa in a configured transformer environment:
+
+`python -m src.nlp.train_transformer`
+
+Run automated tests:
+
+`python -m pytest -q`
+
+### Inference
+
+With the trained model artifacts restored and inference dependencies installed:
+
+`python -m src.nlp.predict --text "Your claim here"`
+
+### Model Artifacts
+
+Large trained model weights and datasets are excluded from Git. Restore the trained RoBERTa weights and tokenizer into `models/nlp/roberta_best/` before running transformer inference.
+
+### Important Limitations
+
+SATYAMLENS currently provides preliminary, unverified text classifications. Predictions must not be interpreted as factual verdicts.
+
+Evidence retrieval and evidence-based claim verification will be implemented in Phase 4.
+
+**Current version:** v0.3.0
+
+**Phase 3:** NLP Model Development — Completed
+
+**Next Phase:** Evidence Retrieval and Fact Verification

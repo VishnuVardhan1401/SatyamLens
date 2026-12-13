@@ -63,3 +63,37 @@ in this file.
 - Research and dataset selection.
 - Initial LIAR and FEVER dataset acquisition.
 - FaceForensics++ sample acquisition.
+
+## [0.3.0] - 2026-12-13
+
+### Added
+- Six-class NLP misinformation classification using the LIAR dataset.
+- TF-IDF feature extraction and classical machine learning pipelines.
+- Logistic Regression, Multinomial Naive Bayes and Linear SVM classifiers.
+- Hyperparameter tuning and class imbalance handling.
+- RoBERTa-base fine-tuning using Google Colab.
+- Validation-based model selection and held-out test evaluation.
+- Confusion matrices and classification reports.
+- Reusable claim prediction interface with input validation.
+- 28 new automated NLP tests.
+
+### Performance
+- Best classical validation Macro F1: 25.24%.
+- RoBERTa validation accuracy: 29.52%.
+- RoBERTa validation Macro F1: 28.53%.
+- Relative validation Macro F1 improvement: 13.03%.
+- Held-out test accuracy: 30.24%.
+- Held-out test Macro F1: 29.54%.
+- Total automated tests: 100 passing.
+
+### Documentation
+- Updated README, architecture, model card and NLP experiment report.
+- Documented custom claim predictions and model limitations.
+
+### Known Limitations
+- Limited generalization beyond the LIAR dataset.
+- Uncalibrated model probabilities.
+- Predictions require external evidence and must not be treated as factual verdicts.
+
+### Next Phase
+- Evidence retrieval and evidence-based fact verification.
