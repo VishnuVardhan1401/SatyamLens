@@ -197,3 +197,9 @@ Large trained model weights and datasets are excluded from Git. Restore the trai
 SATYAMLENS currently provides preliminary, unverified text classifications. Predictions must not be interpreted as factual verdicts.
 
 Evidence retrieval and evidence-based claim verification will be implemented in Phase 4.
+
+**Current version:** v0.3.0
+
+**Phase 3:** NLP Model Development — Completed
+
+**Next Phase:** Evidence Retrieval and Fact Verification
